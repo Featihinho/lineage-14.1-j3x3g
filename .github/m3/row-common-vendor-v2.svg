@@ -7,6 +7,6 @@
     <path d="M29.5 28.5 L38 33 L46.5 28.5 M38 33 V42" />
   </g>
   <text x="72" y="29.5" fill="#ECE6F0" font-family="'GoogleSansM3', 'Google Sans', 'Product Sans', sans-serif" font-size="15.5" font-weight="500">Common Vendor Blobs</text>
-  <text x="72" y="48" fill="#9A93A5" font-family="'GoogleSansM3', 'Google Sans', 'Product Sans', sans-serif" font-size="12.5" font-weight="400">Shared Samsung proprietary vendor files (djeman)</text>
+  <text x="72" y="48" fill="#9A93A5" font-family="'GoogleSansM3', 'Google Sans', 'Product Sans', sans-serif" font-size="12.5" font-weight="400">Shared Samsung proprietary vendor files</text>
   <path d="M604 37 L612 29 M606 29 H612 V35" stroke="#9A93A5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
 </svg>
