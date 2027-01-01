@@ -9,16 +9,16 @@
   <project path="bootable/recovery-twrp" name="omnirom/android_bootable_recovery" revision="android-7.1" />
 
   <!-- Spreadtrum SC8830 / Sharkls Common & Vendor HALs -->
-  <project path="device/samsung/sharkls-common" name="ReQoRB/android_device_samsung_sharkls-common" revision="cm-14.1" />
+  <project path="device/samsung/sharkls-common" name="Featihinho/android_device_samsung_sharkls-common" revision="cm-14.1" />
   <project path="vendor/samsung/common" name="djeman/android_vendor_samsung_common" revision="cm-14.1" />
-  <project path="vendor/sprd" name="ReQoRB/android_vendor_sprd" revision="cm-14.1" />
+  <project path="vendor/sprd" name="Featihinho/android_vendor_sprd" revision="cm-14.1" />
 
   <!-- Samsung Galaxy J3 2016 3G (SM-J320H / j3x3g) Device, Kernel & Vendor -->
-  <project path="device/samsung/j3x3g" name="ReQoRB/android_device_samsung_j3x3g" revision="cm-14.1" />
-  <project path="vendor/samsung/j3x3g" name="ReQoRB/android_vendor_samsung_j3x3g" revision="cm-14.1" />
-  <project path="kernel/samsung/j3x3g" name="ReQoRB/android_kernel_samsung_j3x3g" revision="cm-14.1" />
+  <project path="device/samsung/j3x3g" name="Featihinho/android_device_samsung_j3x3g" revision="cm-14.1" />
+  <project path="vendor/samsung/j3x3g" name="Featihinho/android_vendor_samsung_j3x3g" revision="cm-14.1" />
+  <project path="kernel/samsung/j3x3g" name="Featihinho/android_kernel_samsung_j3x3g" revision="cm-14.1" />
 
   <!-- Updated Prebuilt Chromium WebView -->
   <remove-project name="LineageOS/android_external_chromium-webview_prebuilt_arm" />
-  <project path="external/chromium-webview/prebuilt/arm" name="ReQoRB/android_external_chromium-webview_prebuilt_arm" revision="cm-14.1" clone-depth="1" />
+  <project path="external/chromium-webview/prebuilt/arm" name="Featihinho/android_external_chromium-webview_prebuilt_arm" revision="cm-14.1" clone-depth="1" />
 </manifest>
