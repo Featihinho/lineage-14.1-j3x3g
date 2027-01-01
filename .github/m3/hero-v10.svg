@@ -5,11 +5,11 @@
   <text x="32" y="60" fill="#ECE6F0" font-family="'GoogleSansM3', 'Google Sans', 'Product Sans', sans-serif" font-size="32" font-weight="700" letter-spacing="-0.5">LineageOS 14.1</text>
   <text x="32" y="88" fill="#A9A1B4" font-family="'GoogleSansM3', 'Google Sans', 'Product Sans', sans-serif" font-size="14.8" font-weight="400">Samsung Galaxy J3 (2016)</text>
 
-  <rect x="32" y="108" width="100" height="26" rx="13" fill="#163638" />
-  <text x="82" y="125" fill="#2EC7CE" font-family="'GoogleSansM3', 'Google Sans', 'Product Sans', sans-serif" font-size="12" font-weight="500" text-anchor="middle">Android 7.1.2</text>
+  <rect x="32" y="108" width="100" height="26" rx="13" fill="#1C362E" />
+  <text x="82" y="125" fill="#7FE3BE" font-family="'GoogleSansM3', 'Google Sans', 'Product Sans', sans-serif" font-size="12" font-weight="500" text-anchor="middle">Android 7.1.2</text>
 
-  <rect x="138" y="108" width="102" height="26" rx="13" fill="#1C362E" />
-  <text x="189" y="125" fill="#7FE3BE" font-family="'GoogleSansM3', 'Google Sans', 'Product Sans', sans-serif" font-size="12" font-weight="500" text-anchor="middle">Linux 3.10.65</text>
+  <rect x="138" y="108" width="102" height="26" rx="13" fill="#3D3118" />
+  <text x="189" y="125" fill="#F2C96B" font-family="'GoogleSansM3', 'Google Sans', 'Product Sans', sans-serif" font-size="12" font-weight="500" text-anchor="middle">Linux 3.10.65</text>
 
   <rect x="246" y="108" width="87" height="26" rx="13" fill="#3F263C" />
   <text x="289.5" y="125" fill="#F2B8E0" font-family="'GoogleSansM3', 'Google Sans', 'Product Sans', sans-serif" font-size="12" font-weight="500" text-anchor="middle">SM-J320H</text>
